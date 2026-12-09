@@ -45,7 +45,7 @@ public class AuthUser {
 
     public AuthUser() {}
 
-    public AuthUser(String login, String passwordHash, String salt, Role role) {
+    public AuthUser(String login, String passwordHash, Role role) {
         this.login = login;
         this.passwordHash = passwordHash;
         this.role = role;
