@@ -1,0 +1,8 @@
+databaseChangeLog:
+  - changeSet:
+      id: 002-drop-redundant-salt-column
+      author: kuleshov
+      changes:
+        - dropColumn:
+            tableName: auth_users
+            columnName: salt

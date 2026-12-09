@@ -31,9 +31,6 @@ public class AuthUser {
     @Column(name = "password_hash", nullable = false)
     private String passwordHash;
 
-    @Column(nullable = false)
-    private String salt;
-
     @Column(nullable = false, length = 20)
     @Enumerated(EnumType.STRING)
     private Role role;
@@ -51,7 +48,6 @@ public class AuthUser {
     public AuthUser(String login, String passwordHash, String salt, Role role) {
         this.login = login;
         this.passwordHash = passwordHash;
-        this.salt = salt;
         this.role = role;
     }
 
@@ -77,14 +73,6 @@ public class AuthUser {
 
     public void setPasswordHash(String passwordHash) {
         this.passwordHash = passwordHash;
-    }
-
-    public String getSalt() {
-        return salt;
-    }
-
-    public void setSalt(String salt) {
-        this.salt = salt;
     }
 
     public Role getRole() {
